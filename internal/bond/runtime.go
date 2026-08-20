@@ -26,7 +26,9 @@ type BondBag struct {
 }
 
 func NewBondBag() *BondBag {
-	return &BondBag{}
+	bag := &BondBag{}
+	bag.feeds = make(map[string]int)
+	return bag
 }
 
 func (b *BondBag) Set(section string, feed int) {
